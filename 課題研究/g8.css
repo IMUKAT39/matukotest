@@ -1,0 +1,141 @@
+@charset "utf-8";
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    --header-color: #225;
+    --nav-color: #55a;
+
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    background-color: var(--header-color);
+}
+
+header .title {
+    font-size: 20px;
+    color: #fff;
+    height: 50px;
+}
+
+header nav {
+    background-color: var(--nav-color);
+    height: 50px;
+}
+
+main {
+    font-size: 20px;
+}
+
+.drawer-menu-toggle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column;
+    width: 50px;
+    height: 100%;
+    cursor: pointer;
+}
+
+.drawer-menu-toggle .hamburger {
+    height: 2px;
+    width: 30px;
+    background-color: #000;
+    margin-bottom: 7.5px;
+}
+
+.drawer-menu-toggle .hamburger:last-child {
+    margin-bottom: 0;
+}
+
+.drawer-menu {
+    --drawer-menu-width: 300px;
+    --drawer-menu-header-height: 50px;
+}
+
+.drawer-menu input#check {
+    display: none;
+}
+
+.drawer-menu .drawer-menu-contents .drawer-menu-toggle::before {
+    font-size: 30px;
+    content: "×";
+}
+
+.drawer-menu .drawer-menu-contents {
+    position: fixed;
+    display: none;
+    flex-flow: column;
+    top: 0;
+    left: 0;
+    width: var(--drawer-menu-width);
+    height: 100dvh;
+    background-color: #ddd;
+}
+
+.drawer-menu .drawer-menu-contents .drawer-menu-header {
+    width: var(--drawer-menu-width);
+    height: var(--drawer-menu-header-height);
+}
+
+.drawer-menu input#check:checked ~ .drawer-menu-contents {
+    display: flex;
+}
+
+.drawer-menu .drawer-menu-contents .drawer-menu-header {
+    height: var(--drawer-menu-header-height);
+    background-color: var(--nav-color);
+    display: flex;
+    justify-content: flex-end;
+}
+
+.drawer-menu .drawer-menu-contents .drawer-menu-body {
+    overflow: scroll;
+    display: flex;
+    flex-flow: column;
+}
+
+.drawer-menu .drawer-menu-contents .drawer-menu-body .drawer-menu-item {
+    font-size: 15px;
+    padding: 15px;
+    color: #000;
+    text-decoration: none;
+}
+
+.drawer-menu .drawer-menu-contents .drawer-menu-item:hover {
+    background-color: #999;
+}
+
+.drawer-menu input#check:checked ~ .backdrop {
+    content: "";
+    background-color: rgba(0, 0, 0, 0.5);
+    display: block;
+    position: fixed;
+    width: 100vw;
+    height: 100dvh;
+    top: 0;
+    left: 0;
+}
+
+
+
+.home{
+    text-decoration: none;
+    color: #fffafa;
+}
+li{
+    list-style: none;
+}
+body{
+    background-color: #999;
+    background-attachment: fixed;
+   
+    
+}
